@@ -1,0 +1,123 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e8f5e9;
+    color: #1b3a2f;
+}
+
+header {
+    background-image: linear-gradient(#2e7d32, #66bb6a);
+    text-align: center;
+    padding: 30px;
+}
+
+header div {
+    background-color: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 80%;
+    margin: 0px auto;
+}
+
+h1 {
+    font-size: 35px;
+}
+
+header p {
+    font-size: 20px;
+}
+
+header a {
+    background-color: #2e7d32;
+    padding: 10px 20px;
+    border-radius: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+header a:hover {
+    background-color: #43a047;
+}
+
+main {
+    width: 90%;
+    margin: 20px auto;
+}
+
+.about, .shedule, .card, aside {
+    background-color: white;
+    text-align: center;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+
+} 
+
+.about img {
+    width: 80%;
+    border-radius: 15px;
+}
+
+.courses {
+    text-align: center;
+}
+
+.card {
+    width: 28%;
+    display: inline-block;
+    margin: 10px;
+    margin-bottom: 30px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.card:hover {
+    background-color: #dcedc8;
+}
+
+table {
+    border: 2px solid #81c784;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    border: 2px solid #81c784;
+    padding: 12px;
+}
+
+tr:first-child {
+    background-color: #2e7d32;
+    color: white;
+}
+
+aside {
+    background-image: linear-gradient(#fdd835, #fff176);
+}
+
+span {
+    background-color: white;
+    border-radius: 15px;
+    padding: 6px 10px;
+}
+
+aside a {
+    background-color: white;
+    color: #33691e;
+    border-radius: 15px;
+    padding: 10px 16px;
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+}
+
+footer {
+    background-color: #1b3a2f;
+    color: white;
+    text-align: center;
+    padding: 17px;
+    font-size: 20px;
+}
